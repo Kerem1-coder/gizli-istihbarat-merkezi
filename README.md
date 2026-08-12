@@ -1,7 +1,11 @@
-# Gizli İstihbarat Merkezi v3
+# Gizli İstihbarat Merkezi v3.1
 
-Yönetici paneline kullanıcı adı ve şifre değiştirme eklendi.
+Render uyumlu giriş sistemi ve yönetici ayarları.
 
-İlk giriş: `admin` / `admin123`.
+İlk giriş:
+- Kullanıcı: `admin`
+- Şifre: `admin123`
 
-Yönetici panelindeki AYARLAR bölümünden mevcut şifre doğrulanarak kullanıcı adı değiştirilebilir ve yeni şifre belirlenebilir.
+Yönetici panelinden kullanıcı adı ve şifre değiştirilebilir.
+
+Not: Bu prototipte dosya tabanlı veri saklama kullanılır. Gerçek üretim kullanımında kalıcı bir veritabanı ve daha gelişmiş oturum yönetimi önerilir.
