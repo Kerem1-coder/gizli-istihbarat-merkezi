@@ -1,0 +1,8 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GİZLİ İSTİHBARAT MERKEZİ</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="scan"></div><main><header><span>● SYSTEM ONLINE</span><b>GİZLİ İSTİHBARAT MERKEZİ</b><span id="clock"></span></header>
+<section id="login"><div class="box"><div class="ascii">╔════════════════════╗<br>║  CLASSIFIED NODE  ║<br>╚════════════════════╝</div><h1>ERİŞİM GEREKLİ</h1><input id="user" placeholder="KULLANICI ADI"><input id="pass" type="password" placeholder="ŞİFRE"><button onclick="login()">[ SİSTEME GİR ]</button><p id="msg"></p><small>Demo yönetici: admin / admin123</small></div></section>
+<section id="app" class="hidden"><div class="top"><h1>TERMINAL // <span id="who"></span></h1><button onclick="logout()">ÇIKIŞ</button></div><div id="admin" class="grid hidden">
+<div class="box"><h2>// AJAN OLUŞTUR</h2><input id="newu" placeholder="Kullanıcı adı"><input id="newp" type="password" placeholder="Şifre (min. 6)"><button onclick="createUser()">OLUŞTUR</button><div id="users"></div></div>
+<div class="box"><h2>// GÖREV ATA</h2><input id="tt" placeholder="Görev başlığı"><textarea id="td" placeholder="Görev açıklaması"></textarea><select id="tu"></select><button onclick="createTask()">GÖREV ATA</button><div id="tasks"></div></div>
+<div class="box wide"><h2>// AKTİVİTE GÜNLÜĞÜ</h2><div id="logs" class="terminal"></div></div></div>
+<div id="normal" class="box hidden"><h2>// AKTİF GÖREVLER</h2><div id="mytasks"></div></div></section></main><script src="app.js"></script></body></html>
