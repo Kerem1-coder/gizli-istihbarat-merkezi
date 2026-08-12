@@ -1,14 +1,7 @@
-# Gizli İstihbarat Merkezi v2
+# Gizli İstihbarat Merkezi v3
 
-Render için hazırlanmış sürüm.
+Yönetici paneline kullanıcı adı ve şifre değiştirme eklendi.
 
-Render ayarları:
-- Runtime: Python
-- Build Command: `pip install -r requirements.txt`
-- Start Command: `python server.py`
+İlk giriş: `admin` / `admin123`.
 
-Demo yönetici:
-- Kullanıcı: `admin`
-- Şifre: `admin123`
-
-Bu sürüm prototiptir. İnternete açıldıktan sonra gerçek üretim kullanımı için kalıcı veritabanı, HTTPS ve daha güçlü oturum yönetimi eklenmelidir.
+Yönetici panelindeki AYARLAR bölümünden mevcut şifre doğrulanarak kullanıcı adı değiştirilebilir ve yeni şifre belirlenebilir.

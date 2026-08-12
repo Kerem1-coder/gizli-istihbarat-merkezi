@@ -1,1 +1,1 @@
-# No external packages required\n
+# No external packages required
