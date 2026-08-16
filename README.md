@@ -1,1 +1,1 @@
-Gizli İstihbarat Merkezi v6. İlk açılışta yönetici hesabı site üzerinden oluşturulur. Normal kullanıcı görev atayamaz.
+v7: Kullanıcılar görevlerinde YAPACAĞIM / YAPTIM durumunu seçebilir ve görev bazlı mesajlaşabilir. Sadece yönetici görev oluşturur.
