@@ -1,1 +1,1 @@
-v7: Kullanıcılar görevlerinde YAPACAĞIM / YAPTIM durumunu seçebilir ve görev bazlı mesajlaşabilir. Sadece yönetici görev oluşturur.
+v8: Sabit yönetici hesabı. Kurulum ekranı yok. Yalnızca yönetici görev oluşturabilir. Kullanıcılar görev durumunu değiştirebilir ve görev sohbetinde mesajlaşabilir.
